@@ -34,9 +34,28 @@ Link frames to show navigation or interactions.
 Select the specific frame while generating code using Anima plugin.
 
 ## CODE:
+```
+Home Page
 
+<div style="width: 100%; height: 100%; position: relative; background: #F8E113">
+    <div style="width: 190px; height: 48px; left: 92px; top: 320px; position: absolute; background: #F90C0C; box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25) inset"></div>
 
+    <div style="width: 170px; height: 48px; left: 103px; top: 320px; position: absolute; color: #09D3FF; font-size: 32px; font-family: Inter; font-weight: 700; word-wrap: break-word">REGISTER</div>
+</div>
+
+// REGISTER
+color: #09D3FF;
+font-size: 32px;
+font-family: Inter;
+font-weight: 700;
+word-wrap: break-word
+
+Page 2
+
+<div style="width: 100%; height: 100%; position: relative; background: #F40EF9"></div>
+```
 ## OUTPUT:
+<img width="1600" height="900" alt="screenshorts" src="https://github.com/user-attachments/assets/4a36a3b3-93d4-4853-8b47-ca83942ebd3e" />
 
 
 ## RESULT:
